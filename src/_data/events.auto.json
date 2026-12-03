@@ -1,34 +1,5 @@
 [
   {
-    "id": "library-white-plains-sustainability-committee-2026-10-03",
-    "slug": "library-white-plains-sustainability-committee-2026-10-03",
-    "title": "White Plains Sustainability Committee",
-    "category": "Civic",
-    "shortSummary": "Bring in your broken household items and work with a volunteer Repair Coach to fix them!",
-    "fullDescription": "Bring in your broken household items and work with a volunteer Repair Coach to fix them! Lamps, toasters, coffeemakers, jewelry, bicycles, clothing, soft toys, small wooden items, etc This is a free event. Walkins welcome. Scan the QR code for details. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "startTime": "10:00",
-    "endTime": "14:00",
-    "locationName": "White Plains Public Library",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/civic.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/15859288",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "families",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/15859288",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "city-halloween-pumpkin-patch-2026-10-04",
     "slug": "city-halloween-pumpkin-patch-2026-10-04",
     "title": "Halloween Pumpkin Patch",
@@ -3366,7 +3337,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=2&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3393,7 +3364,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/16563573",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "writing and poetry",
       "adults",
@@ -3423,7 +3394,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4240&month=12&year=2026&day=2&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -4622,6 +4593,37 @@
     "importSource": "library"
   },
   {
+    "id": "library-learn-to-knit-registration-required-2026-12-16",
+    "slug": "library-learn-to-knit-registration-required-2026-12-16",
+    "title": "Learn to knit - Registration Required",
+    "category": "Workshop",
+    "shortSummary": "Join us to learn the basics of knitting.",
+    "fullDescription": "Join us to learn the basics of knitting. Registration is required. Check out the full lineup of sewing and crafting classes here! Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "18:00",
+    "endTime": "19:30",
+    "locationName": "White Plains Public Library",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/workshop.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17158753",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "arts and crafts",
+      "training and course instruction",
+      "adults",
+      "adults about 55 and over",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17158753",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
     "id": "city-conservation-board-meeting-2026-12-21",
     "slug": "city-conservation-board-meeting-2026-12-21",
     "title": "Conservation Board Meeting",
@@ -5145,6 +5147,35 @@
     ],
     "organizer": "White Plains Public Library",
     "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17756841",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
+    "id": "library-zumba-at-the-library-2027-01-16",
+    "slug": "library-zumba-at-the-library-2027-01-16",
+    "title": "Zumba at the Library!",
+    "category": "Learning",
+    "shortSummary": "Zumba at the Library!",
+    "fullDescription": "Zumba at the Library! Get moving, have fun, and enjoy an energetic Zumba workout at the library! Join us for an upbeat, beginner-friendly fitness session featuring lively music and easy-to-follow dance moves. All fitness levels are welcome. No dance experience is necessary&mdash;just bring your energy and have fun! Participation in White Plains Public Library programs is voluntary. By taking part in this activity, you acknowledge that you are responsible for your own well-being and accept any risks associated with participation, including the possibility of physical injury. The White Plains Public Library, its employees, trustees, volunteers, and representatives shall not be held liable for any injury, loss, or damage resulting from your participation in this program. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "locationName": "White Plains Public Library, Auditorium",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17165319",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "health and wellness",
+      "adults",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17165319",
     "sourceLabel": "Library calendar",
     "importSource": "library"
   },
