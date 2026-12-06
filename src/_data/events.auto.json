@@ -3389,7 +3389,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=5&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3416,7 +3416,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=5&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -5040,35 +5040,6 @@
     "importSource": "city"
   },
   {
-    "id": "library-intro-to-microsoft-excel-part-2-2027-01-13",
-    "slug": "library-intro-to-microsoft-excel-part-2-2027-01-13",
-    "title": "Intro to Microsoft Excel, Part 2",
-    "category": "Learning",
-    "shortSummary": "This class is for those who can create a simple spreadsheet and use formulas in Excel.",
-    "fullDescription": "This class is for those who can create a simple spreadsheet and use formulas in Excel. Learn to use the fill handle and more complex formulas and formatting. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2027-01-13",
-    "endDate": "2027-01-13",
-    "startTime": "16:00",
-    "endTime": "17:15",
-    "locationName": "White Plains Public Library, Community Room",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/learning.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17981322",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "upcoming",
-    "tags": [
-      "digital technology",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17981322",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "library-affordable-housing-in-white-plains-2027-01-13",
     "slug": "library-affordable-housing-in-white-plains-2027-01-13",
     "title": "Affordable Housing in White Plains",
@@ -5238,6 +5209,35 @@
     "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3664&month=1&year=2027&day=19&calType=0",
     "sourceLabel": "City calendar",
     "importSource": "city"
+  },
+  {
+    "id": "library-edge-marketing-team-meeting-2027-01-19",
+    "slug": "library-edge-marketing-team-meeting-2027-01-19",
+    "title": "Edge Marketing Team Meeting",
+    "category": "Civic",
+    "shortSummary": "A meeting of the teen volunteers on the Edge marketing team.",
+    "fullDescription": "A meeting of the teen volunteers on the Edge marketing team. To join us, email Kat at kcarroll@whiteplainslibrary.org; include your full name, school and grade level, and the date(s) you'll attend. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-19",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "locationName": "White Plains Public Library, Edge Living Room",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/civic.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/18085745",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "volunteering",
+      "teens",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18085745",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
   },
   {
     "id": "city-planning-board-meeting-2027-01-19",
