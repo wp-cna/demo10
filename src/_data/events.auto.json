@@ -3494,7 +3494,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=8&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3521,7 +3521,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=8&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3548,7 +3548,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17939920",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "educational presentations",
       "jobs and careers",
@@ -3582,7 +3582,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17385101",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "other city department program",
       "adults",
@@ -3611,7 +3611,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17616119",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "educational presentations",
       "adults",
@@ -4125,6 +4125,36 @@
     "importSource": "city"
   },
   {
+    "id": "library-wellness-connection-2026-12-14",
+    "slug": "library-wellness-connection-2026-12-14",
+    "title": "Wellness Connection",
+    "category": "Learning",
+    "shortSummary": "Join Jeffrey from Inclure, a program developed by the Harris Project &amp; WJCS that brings teens together for fun, supportive, and wellness-centered…",
+    "fullDescription": "Join Jeffrey from Inclure, a program developed by the Harris Project &amp; WJCS that brings teens together for fun, supportive, and wellness-centered programming. Each week, we&rsquo;ll explore different ways to improve physical, mental, and emotional well-being. Whether it's through stress management techniques, light movement, or guided breathing exercises, teens will develop skills to build confidence, foster positive relationships, and enhance their overall sense of well-being. For teens in grades 7-12 on a first-come, first-served basis. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "locationName": "White Plains Public Library, Auditorium",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17682457",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "fun and games",
+      "health and wellness",
+      "teens",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17682457",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
     "id": "library-cuny-information-session-2026-12-14",
     "slug": "library-cuny-information-session-2026-12-14",
     "title": "CUNY Information Session",
@@ -4305,6 +4335,34 @@
     "importSource": "library"
   },
   {
+    "id": "city-white-plains-urban-renewal-agency-special-meeting-2026-12-16",
+    "slug": "city-white-plains-urban-renewal-agency-special-meeting-2026-12-16",
+    "title": "White Plains Urban Renewal Agency Special Meeting",
+    "category": "Civic",
+    "shortSummary": "White Plains Urban Renewal Agency Special Meeting is listed on the official White Plains city calendar.",
+    "fullDescription": "White Plains Urban Renewal Agency Special Meeting is listed on the official White Plains city calendar. It is set for White Plains, NY. Use the official city page for agendas, updates, and any location changes.",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "15:15",
+    "endTime": "15:30",
+    "locationName": "White Plains",
+    "locationAddress": "White Plains, NY",
+    "image": "/assets/img/events/civic.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4729&month=12&year=2026&day=16&calType=0",
+    "ctaLabel": "Open city page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "city calendar",
+      "public meeting"
+    ],
+    "organizer": "City of White Plains",
+    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4729&month=12&year=2026&day=16&calType=0",
+    "sourceLabel": "City calendar",
+    "importSource": "city"
+  },
+  {
     "id": "library-know-your-rights-taller-virtual-conozca-sus-derechos-2026-12-16",
     "slug": "library-know-your-rights-taller-virtual-conozca-sus-derechos-2026-12-16",
     "title": "Know Your Rights / Taller virtual: Conozca sus derechos",
@@ -4367,6 +4425,38 @@
     "importSource": "library"
   },
   {
+    "id": "library-virtual-tours-in-the-igloo-2026-12-17",
+    "slug": "library-virtual-tours-in-the-igloo-2026-12-17",
+    "title": "Virtual Tours (in the Igloo)",
+    "category": "Learning",
+    "shortSummary": "This series of programs allows participants to virtually visit selected locations via the Igloo panoramic video room in the library.",
+    "fullDescription": "This series of programs allows participants to virtually visit selected locations via the Igloo panoramic video room in the library. Selections will be based on crowd choice. Held in the Library's panoramic Igloo content room (near Trove entrance on 2nd floor), funded by the Library Foundation and Optimum. Presented by Digital Media Specialist Austin Olney. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "startTime": "12:15",
+    "endTime": "12:45",
+    "locationName": "White Plains Public Library, The Igloo - Optimum Technology Room",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17722364",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "digital technology",
+      "educational presentations",
+      "nature & environment",
+      "adults",
+      "adults about 55 and over",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17722364",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
     "id": "library-creative-writing-workshop-for-grades-3-6-2026-12-17",
     "slug": "library-creative-writing-workshop-for-grades-3-6-2026-12-17",
     "title": "Creative Writing Workshop for Grades 3-6",
@@ -4423,6 +4513,36 @@
     "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4148&month=12&year=2026&day=21&calType=0",
     "sourceLabel": "City calendar",
     "importSource": "city"
+  },
+  {
+    "id": "library-graphic-novel-chat-and-bingo-snowlands-a-blood-moon-2026-12-22",
+    "slug": "library-graphic-novel-chat-and-bingo-snowlands-a-blood-moon-2026-12-22",
+    "title": "Graphic Novel Chat & BINGO: Snowlands: A Blood Moon",
+    "category": "Learning",
+    "shortSummary": "Join us for some fun by talking about Snowlands: A Blood Moon by Morr Meroz!",
+    "fullDescription": "Join us for some fun by talking about Snowlands: A Blood Moon by Morr Meroz! The first 4 students to register will receive a free copy of the graphic novel. Upon registration, please come to the Trove reference desk to pick up your free copy of the graphic novel. Other participants can have a copy placed on hold for them. For best discussion results, please make sure to read the graphic novel before coming to the program. We will also be playing a BINGO game based on Snowlands: A Blood Moon and snacking on treats. About Snowlands: A Blood Moon : Feba, an orphaned wolf cub, is believed to be cursed. Her rare white fur is said to be a bad omen. When a mysterious creature starts killing members of Feba's pack one by one, all eyes fall on her. She has no choice but to run away, forced to roam the perilous Snowlands all on her own ... Until she meets Usha, a fiercely independent leopard, and Batu, a bumbling wildcat, each with their own secrets and reasons for wandering the Snowlands. Together, they form an unlikely trio, bound by fate. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-22",
+    "endDate": "2026-12-22",
+    "startTime": "17:00",
+    "endTime": "18:00",
+    "locationName": "White Plains Public Library",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17255176",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "books and authors",
+      "children",
+      "elementary school (grades 1 - 6)",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17255176",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
   },
   {
     "id": "city-christmas-city-offices-closed-2026-12-25",
@@ -5013,35 +5133,6 @@
     "importSource": "city"
   },
   {
-    "id": "library-edge-marketing-team-meeting-2027-01-19",
-    "slug": "library-edge-marketing-team-meeting-2027-01-19",
-    "title": "Edge Marketing Team Meeting",
-    "category": "Civic",
-    "shortSummary": "A meeting of the teen volunteers on the Edge marketing team.",
-    "fullDescription": "A meeting of the teen volunteers on the Edge marketing team. To join us, email Kat at kcarroll@whiteplainslibrary.org; include your full name, school and grade level, and the date(s) you'll attend. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2027-01-19",
-    "endDate": "2027-01-19",
-    "startTime": "16:30",
-    "endTime": "17:30",
-    "locationName": "White Plains Public Library, Edge Living Room",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/civic.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/18085745",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "upcoming",
-    "tags": [
-      "volunteering",
-      "teens",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18085745",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "city-planning-board-meeting-2027-01-19",
     "slug": "city-planning-board-meeting-2027-01-19",
     "title": "Planning Board Meeting",
@@ -5161,6 +5252,36 @@
     ],
     "organizer": "White Plains Public Library",
     "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18094488",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
+    "id": "library-earring-making-workshop-2027-01-22",
+    "slug": "library-earring-making-workshop-2027-01-22",
+    "title": "Earring Making Workshop",
+    "category": "Workshop",
+    "shortSummary": "Joan Lloyd donates hundreds of pairs of beaded earrings every year to women's shelters.",
+    "fullDescription": "Joan Lloyd donates hundreds of pairs of beaded earrings every year to women's shelters. Participants can create beautiful beaded earrings for themselves and for women who are domestic violence survivors. Check out the full lineup of crafting and stitching classes! Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "locationName": "White Plains Public Library, Auditorium",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/workshop.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17781405",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "arts and crafts",
+      "adults",
+      "adults about 55 and over",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17781405",
     "sourceLabel": "Library calendar",
     "importSource": "library"
   },
