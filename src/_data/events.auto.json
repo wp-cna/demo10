@@ -1,34 +1,5 @@
 [
   {
-    "id": "library-salsa-with-addie-2026-10-10",
-    "slug": "library-salsa-with-addie-2026-10-10",
-    "title": "Salsa with Addie",
-    "category": "Learning",
-    "shortSummary": "Partner work is encouraged.",
-    "fullDescription": "Partner work is encouraged. Saturdays: October 3, 10 and 31 Participation in White Plains Public Library programs is voluntary. By taking part in this activity, you acknowledge that you are responsible for your own well-being and accept any risks associated with participation, including the possibility of physical injury. The White Plains Public Library, its employees, trustees, volunteers, and representatives shall not be held liable for any injury, loss, or damage resulting from your participation in this program. Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-10",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "locationName": "White Plains Public Library, Auditorium,Museum Gallery",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/learning.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17106203",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "international and multicultural",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17106203",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "bid-oktoberfest-2026-rain-or-shine-2026-10-11",
     "slug": "bid-oktoberfest-2026-rain-or-shine-2026-10-11",
     "title": "Oktoberfest 2026 – RAIN OR SHINE",
@@ -3640,7 +3611,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=9&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3667,7 +3638,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=9&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3694,7 +3665,7 @@
     "externalUrl": "https://wpbid.com/events/downtown-dance-at-arthur-murray/",
     "ctaLabel": "Open event page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "downtown",
       "bid"
@@ -3722,7 +3693,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17560175",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "educational presentations",
       "adults",
@@ -4245,6 +4216,34 @@
     "importSource": "city"
   },
   {
+    "id": "city-board-of-ethics-meeting-2026-12-15",
+    "slug": "city-board-of-ethics-meeting-2026-12-15",
+    "title": "Board of Ethics Meeting",
+    "category": "Civic",
+    "shortSummary": "Board of Ethics Meeting is listed on the official White Plains city calendar.",
+    "fullDescription": "Board of Ethics Meeting is listed on the official White Plains city calendar. It is set for White Plains, NY. Use the official city page for agendas, updates, and any location changes.",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "startTime": "15:00",
+    "endTime": null,
+    "locationName": "White Plains",
+    "locationAddress": "White Plains, NY",
+    "image": "/assets/img/events/civic.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4742&month=12&year=2026&day=15&calType=0",
+    "ctaLabel": "Open city page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "city calendar",
+      "public meeting"
+    ],
+    "organizer": "City of White Plains",
+    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4742&month=12&year=2026&day=15&calType=0",
+    "sourceLabel": "City calendar",
+    "importSource": "city"
+  },
+  {
     "id": "library-smiles-through-slime-2026-12-15",
     "slug": "library-smiles-through-slime-2026-12-15",
     "title": "Smiles Through Slime",
@@ -4331,6 +4330,35 @@
     ],
     "organizer": "White Plains Public Library",
     "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17256749",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
+  },
+  {
+    "id": "library-westchester-breathes-2026-12-16",
+    "slug": "library-westchester-breathes-2026-12-16",
+    "title": "Westchester Breathes",
+    "category": "Learning",
+    "shortSummary": "Participate in a program of gentle movement, breathing and relaxation exercises shown to reduce the experience of stress and have a positive impact on health…",
+    "fullDescription": "Participate in a program of gentle movement, breathing and relaxation exercises shown to reduce the experience of stress and have a positive impact on health and well-being. This program will meet on Wednesdays: November 4th, 18th &amp; 25 and December 2nd, 9th &amp; 16th from 1-2PM. For more information about Westchester Breathes programs, go to conversations.westchesterlibraries.org/breathe Please register once and attend as many sessions as you can. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "13:00",
+    "endTime": "14:00",
+    "locationName": "White Plains Public Library, Galaxy Hall",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17589097",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "health and wellness",
+      "adults",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17589097",
     "sourceLabel": "Library calendar",
     "importSource": "library"
   },
