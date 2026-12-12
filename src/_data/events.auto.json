@@ -3774,7 +3774,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4580&month=12&year=2026&day=11&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3801,7 +3801,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4726&month=12&year=2026&day=11&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar"
     ],
@@ -3828,7 +3828,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17212945",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "educational presentations",
@@ -4329,6 +4329,37 @@
     "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4729&month=12&year=2026&day=16&calType=0",
     "sourceLabel": "City calendar",
     "importSource": "city"
+  },
+  {
+    "id": "library-craft-and-chat-2026-12-16",
+    "slug": "library-craft-and-chat-2026-12-16",
+    "title": "Craft and Chat",
+    "category": "Learning",
+    "shortSummary": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place.",
+    "fullDescription": "Join us for a craft activity and some self-care conversation with Jay from My Sister's Place. Registration recommended, so we can prepare enough craft supplies. For teens grades 7-12. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "locationName": "White Plains Public Library, Edge Media Lab",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/18013496",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "arts and crafts",
+      "fun and games",
+      "health and wellness",
+      "teens",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/18013496",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
   },
   {
     "id": "library-know-your-rights-taller-virtual-conozca-sus-derechos-2026-12-16",
