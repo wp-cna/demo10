@@ -1,91 +1,5 @@
 [
   {
-    "id": "city-last-day-to-donate-for-youth-bureau-thanksgiving-food-drive-2026-10-16",
-    "slug": "city-last-day-to-donate-for-youth-bureau-thanksgiving-food-drive-2026-10-16",
-    "title": "Last Day to Donate for Youth Bureau Thanksgiving Food Drive",
-    "category": "Food & Downtown",
-    "shortSummary": "Last Day to Donate for Youth Bureau Thanksgiving Food Drive is listed on the official White Plains city calendar.",
-    "fullDescription": "Last Day to Donate for Youth Bureau Thanksgiving Food Drive is listed on the official White Plains city calendar. It is set for White Plains, NY. Use the official city page for agendas, updates, and any location changes.",
-    "startDate": "2026-10-16",
-    "endDate": "2026-10-16",
-    "startTime": null,
-    "endTime": null,
-    "locationName": "White Plains",
-    "locationAddress": "White Plains, NY",
-    "image": "/assets/img/events/food.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4714&month=10&year=2026&day=16&calType=0",
-    "ctaLabel": "Open city page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "city calendar"
-    ],
-    "organizer": "City of White Plains",
-    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4714&month=10&year=2026&day=16&calType=0",
-    "sourceLabel": "City calendar",
-    "importSource": "city"
-  },
-  {
-    "id": "library-beginner-painting-workshop-2026-10-16",
-    "slug": "library-beginner-painting-workshop-2026-10-16",
-    "title": "Beginner Painting Workshop",
-    "category": "Workshop",
-    "shortSummary": "Discover the joy of bringing canvas to life!",
-    "fullDescription": "Discover the joy of bringing canvas to life! In this beginner-friendly painting workshop, you will learn essential techniques to build confidence with brush and paint. From color mixing and brushwork to layering and composition, our step-by-step guidance will help you bring your vision to reality. Check out the full lineup of sewing and crafting classes here! Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-16",
-    "endDate": "2026-10-16",
-    "startTime": "14:00",
-    "endTime": "16:00",
-    "locationName": "White Plains Public Library, Museum Gallery",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/workshop.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17158497",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "fun and games",
-      "arts and crafts",
-      "adults about 55 and over",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17158497",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
-    "id": "city-the-spot-2026-10-16",
-    "slug": "city-the-spot-2026-10-16",
-    "title": "The Spot",
-    "category": "Community",
-    "shortSummary": "The Spot is listed on the official White Plains city calendar.",
-    "fullDescription": "The Spot is listed on the official White Plains city calendar. It is set for White Plains Community Center, White Plains, NY. Use the official city page for agendas, updates, and any location changes.",
-    "startDate": "2026-10-16",
-    "endDate": "2026-10-16",
-    "startTime": "18:00",
-    "endTime": "21:00",
-    "locationName": "White Plains Community Center",
-    "locationAddress": "White Plains, NY",
-    "image": "/assets/img/events/community.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4711&month=10&year=2026&day=16&calType=0",
-    "ctaLabel": "Open city page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "city calendar",
-      "community center"
-    ],
-    "organizer": "City of White Plains",
-    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4711&month=10&year=2026&day=16&calType=0",
-    "sourceLabel": "City calendar",
-    "importSource": "city"
-  },
-  {
     "id": "city-red-leaf-yellow-leaf-fall-nature-walk-2026-10-17",
     "slug": "city-red-leaf-yellow-leaf-fall-nature-walk-2026-10-17",
     "title": "Red Leaf, Yellow Leaf, Fall Nature Walk",
@@ -3967,7 +3881,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=3663&month=12&year=2026&day=15&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar",
       "public meeting",
@@ -3996,7 +3910,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4572&month=12&year=2026&day=15&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar",
       "community center"
@@ -4024,7 +3938,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4742&month=12&year=2026&day=15&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar",
       "public meeting"
@@ -4052,7 +3966,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17701928",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "educational presentations",
@@ -4085,7 +3999,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4360&month=12&year=2026&day=15&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar",
       "public meeting"
