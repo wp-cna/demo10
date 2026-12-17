@@ -1,62 +1,5 @@
 [
   {
-    "id": "city-red-leaf-yellow-leaf-fall-nature-walk-2026-10-17",
-    "slug": "city-red-leaf-yellow-leaf-fall-nature-walk-2026-10-17",
-    "title": "Red Leaf, Yellow Leaf, Fall Nature Walk",
-    "category": "Community",
-    "shortSummary": "Red Leaf, Yellow Leaf, Fall Nature Walk is listed on the official White Plains city calendar.",
-    "fullDescription": "Red Leaf, Yellow Leaf, Fall Nature Walk is listed on the official White Plains city calendar. It is set for Jack Harrington Greenway, White Plains, NY. Use the official city page for agendas, updates, and any location changes.",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-17",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "locationName": "Jack Harrington Greenway",
-    "locationAddress": "White Plains, NY",
-    "image": "/assets/img/events/community.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4582&month=10&year=2026&day=17&calType=0",
-    "ctaLabel": "Open city page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "city calendar"
-    ],
-    "organizer": "City of White Plains",
-    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4582&month=10&year=2026&day=17&calType=0",
-    "sourceLabel": "City calendar",
-    "importSource": "city"
-  },
-  {
-    "id": "library-young-musicians-of-westchester-the-jazz-kwintet-2026-10-17",
-    "slug": "library-young-musicians-of-westchester-the-jazz-kwintet-2026-10-17",
-    "title": "Young Musicians of Westchester: 'The Jazz Kwintet'",
-    "category": "Learning",
-    "shortSummary": "Young Musicians of Westchester, an all-volunteer nonprofit organization, assists musicians embarking on professional careers with opportunities to perform for…",
-    "fullDescription": "Young Musicians of Westchester, an all-volunteer nonprofit organization, assists musicians embarking on professional careers with opportunities to perform for Westchester audiences in free public concerts. Students and recent alumni from great music conservatories, including Juilliard, Bard, Yale, CUNY Graduate Center, SUNY Purchase and the Aaron Copland School of Music, participate in our concerts and receive stipends for their performances. Concerts take place in New Rochelle, Scarsdale, White Plains and Yonkers, bringing live music performances to community residents who might not be able to attend and enjoy these events. Please see more about our organization at https://www.youngmusiciansofwestchester.org/ Check the library page for registration, tickets, and any schedule updates.",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-17",
-    "startTime": "14:00",
-    "endTime": "15:00",
-    "locationName": "White Plains Public Library, Auditorium",
-    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
-    "image": "/assets/img/events/learning.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://calendar.whiteplainslibrary.org/event/16413664",
-    "ctaLabel": "Open library page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "performing arts",
-      "families",
-      "adults",
-      "library"
-    ],
-    "organizer": "White Plains Public Library",
-    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/16413664",
-    "sourceLabel": "Library calendar",
-    "importSource": "library"
-  },
-  {
     "id": "city-halloween-parade-2026-10-18",
     "slug": "city-halloween-parade-2026-10-18",
     "title": "Halloween Parade",
@@ -4027,7 +3970,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17256749",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "friends of the library meeting",
       "adults",
@@ -4056,7 +3999,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17589097",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "health and wellness",
       "adults",
@@ -4085,7 +4028,7 @@
     "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4729&month=12&year=2026&day=16&calType=0",
     "ctaLabel": "Open city page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "city calendar",
       "public meeting"
@@ -4113,7 +4056,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/18013496",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "fun and games",
@@ -4144,7 +4087,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/18058518",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "educational presentations",
       "adults",
@@ -4175,7 +4118,7 @@
     "externalUrl": "https://calendar.whiteplainslibrary.org/event/17158753",
     "ctaLabel": "Open library page",
     "featured": false,
-    "status": "upcoming",
+    "status": "past",
     "tags": [
       "arts and crafts",
       "training and course instruction",
