@@ -1,32 +1,5 @@
 [
   {
-    "id": "city-home-energy-savings-workshop-2026-10-22",
-    "slug": "city-home-energy-savings-workshop-2026-10-22",
-    "title": "Home Energy Savings Workshop",
-    "category": "Workshop",
-    "shortSummary": "Home Energy Savings Workshop is listed on the official White Plains city calendar.",
-    "fullDescription": "Home Energy Savings Workshop is listed on the official White Plains city calendar. It is set for Home Energy Savings Workshop, The City of White Plains and Sustainable Westchester present the Home Energy Savings Workshop at the White Plains Public Library on Thursday, October 22, 2026, at 6:30 pm.. Use the official city page for agendas, updates, and any location changes.",
-    "startDate": "2026-10-22",
-    "endDate": "2026-10-22",
-    "startTime": "18:30",
-    "endTime": null,
-    "locationName": "Home Energy Savings Workshop",
-    "locationAddress": "The City of White Plains and Sustainable Westchester present the Home Energy Savings Workshop at the White Plains Public Library on Thursday, October 22, 2026, at 6:30 pm.",
-    "image": "/assets/img/events/workshop.svg",
-    "flyerPdf": null,
-    "externalUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4702&month=10&year=2026&day=22&calType=0",
-    "ctaLabel": "Open city page",
-    "featured": false,
-    "status": "past",
-    "tags": [
-      "city calendar"
-    ],
-    "organizer": "City of White Plains",
-    "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4702&month=10&year=2026&day=22&calType=0",
-    "sourceLabel": "City calendar",
-    "importSource": "city"
-  },
-  {
     "id": "library-chair-yoga-with-maria-madhavi-2026-10-23",
     "slug": "library-chair-yoga-with-maria-madhavi-2026-10-23",
     "title": "Chair Yoga with Maria Madhavi",
@@ -4979,6 +4952,35 @@
     "sourceUrl": "https://www.cityofwhiteplains.com/Calendar.aspx?EID=4731&month=2&year=2027&day=3&calType=0",
     "sourceLabel": "City calendar",
     "importSource": "city"
+  },
+  {
+    "id": "library-african-american-genealogy-for-beginners-2027-02-04",
+    "slug": "library-african-american-genealogy-for-beginners-2027-02-04",
+    "title": "African American Genealogy for Beginners",
+    "category": "Learning",
+    "shortSummary": "Historian and educator Dennis Richmond, Jr.",
+    "fullDescription": "Historian and educator Dennis Richmond, Jr. takes attendees inside his own family history to demonstrate how everyday records can uncover extraordinary stories. Using discoveries from his family tree, Richmond will explore the power of military records, the importance of examining neighboring households on census records, and the value of city directories for tracing relatives between census years. Attendees will learn how looking beyond names and dates can reveal relationships, residences, occupations, migrations, and unexpected family connections&mdash;while gaining practical strategies they can apply to their own genealogical research. Check the library page for registration, tickets, and any schedule updates.",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-04",
+    "startTime": "19:00",
+    "endTime": "20:00",
+    "locationName": "White Plains Public Library, Virtual",
+    "locationAddress": "100 Martine Avenue, White Plains, NY 10601",
+    "image": "/assets/img/events/learning.svg",
+    "flyerPdf": null,
+    "externalUrl": "https://calendar.whiteplainslibrary.org/event/17444829",
+    "ctaLabel": "Open library page",
+    "featured": false,
+    "status": "upcoming",
+    "tags": [
+      "history & genealogy",
+      "adults",
+      "library"
+    ],
+    "organizer": "White Plains Public Library",
+    "sourceUrl": "https://calendar.whiteplainslibrary.org/event/17444829",
+    "sourceLabel": "Library calendar",
+    "importSource": "library"
   },
   {
     "id": "city-black-history-month-celebration-2027-02-11",
